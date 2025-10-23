@@ -25,8 +25,8 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$plugin->version   = 2025102201;        // The current plugin version (Date: YYYYMMDDXX).
-$plugin->requires  = 2024042200;      // Requires Moodle 3.11+ (adjust as needed).
+$plugin->version   = 2025102201;
+$plugin->requires  = 2024042200;      // Requires Moodle 4.4.0
 $plugin->component = 'block_courseanchors';
 $plugin->maturity  = MATURITY_STABLE;
 $plugin->release   = 'v1.0';
